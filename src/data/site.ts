@@ -69,5 +69,5 @@ export const MAIN_VIDEO = { src: "/gambar/Video.mp4", poster: "/gambar/Drone.png
 export const DOCS: DocItem[] = [
   { title: "Tahap 1", desc: "Perakitan Komponen", label: "Foto perakitan", img: "/gambar/perakitan1.jpeg" },
   { title: "Tahap 2", desc: "Program dan Kalibrasi", label: "Foto program dan kalibrasi", img: "/gambar/perakitan2.JPG" },
-  { title: "Tahap 3", desc: "Kai ganteng", label: "Foto hasil akhir", img: "/gambar/perakitan3.png" },
+  { title: "Tahap 3", desc: "Pengujian dan Validasi", label: "Foto hasil akhir", img: "/gambar/perakitan3.png" },
 ];
